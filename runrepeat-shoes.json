@@ -792,6 +792,12 @@
     "title": "adidas Ultrarun 5"
   },
   {
+    "brand": "adidas",
+    "name": "adidas-zenboost",
+    "url": "https://runrepeat.com/adidas-zenboost",
+    "title": "adidas Zenboost"
+  },
+  {
     "brand": "air-jordan",
     "name": "air-jordan-1-low",
     "url": "https://runrepeat.com/air-jordan-1-low",
@@ -1168,6 +1174,12 @@
     "name": "asics-dynablast-5",
     "url": "https://runrepeat.com/asics-dynablast-5",
     "title": "ASICS Dynablast 5"
+  },
+  {
+    "brand": "asics",
+    "name": "asics-dynablast-6",
+    "url": "https://runrepeat.com/asics-dynablast-6",
+    "title": "ASICS Dynablast 6"
   },
   {
     "brand": "asics",
@@ -1762,6 +1774,12 @@
     "name": "brooks-adrenaline-gts-23",
     "url": "https://runrepeat.com/brooks-adrenaline-gts-23",
     "title": "Brooks Adrenaline GTS 23"
+  },
+  {
+    "brand": "brooks",
+    "name": "brooks-adrenaline-gts-24",
+    "url": "https://runrepeat.com/brooks-adrenaline-gts-24",
+    "title": "Brooks Adrenaline GTS 24"
   },
   {
     "brand": "brooks",
@@ -2377,6 +2395,12 @@
   },
   {
     "brand": "hoka",
+    "name": "hoka-clifton-11-gtx",
+    "url": "https://runrepeat.com/hoka-clifton-11-gtx",
+    "title": "HOKA Clifton 11 GTX"
+  },
+  {
+    "brand": "hoka",
     "name": "hoka-clifton-9",
     "url": "https://runrepeat.com/hoka-clifton-9",
     "title": "HOKA Clifton 9"
@@ -2596,12 +2620,6 @@
     "name": "hoka-speedgoat-5-gtx",
     "url": "https://runrepeat.com/hoka-speedgoat-5-gtx",
     "title": "HOKA Speedgoat 5 GTX"
-  },
-  {
-    "brand": "hoka",
-    "name": "hoka-speedgoat-6",
-    "url": "https://runrepeat.com/hoka-speedgoat-6",
-    "title": "HOKA Speedgoat 6"
   },
   {
     "brand": "hoka",
@@ -3216,6 +3234,12 @@
     "title": "Merrell Vapor Glove 6"
   },
   {
+    "brand": "merrell",
+    "name": "merrell-vapor-glove-7",
+    "url": "https://runrepeat.com/merrell-vapor-glove-7",
+    "title": "Merrell Vapor Glove 7"
+  },
+  {
     "brand": "mizuno",
     "name": "mizuno-neo-vista",
     "url": "https://runrepeat.com/mizuno-neo-vista",
@@ -3496,12 +3520,6 @@
     "name": "new-balance-990-v4",
     "url": "https://runrepeat.com/new-balance-990-v4",
     "title": "New Balance 990 v4"
-  },
-  {
-    "brand": "new-balance",
-    "name": "new-balance-990-v6",
-    "url": "https://runrepeat.com/new-balance-990-v6",
-    "title": "New Balance 990 v6"
   },
   {
     "brand": "new-balance",
@@ -4993,24 +5011,6 @@
   },
   {
     "brand": "nobull",
-    "name": "nobull-allday-knit",
-    "url": "https://runrepeat.com/nobull-allday-knit",
-    "title": "NOBULL Allday Knit"
-  },
-  {
-    "brand": "nobull",
-    "name": "nobull-allday-ripstop",
-    "url": "https://runrepeat.com/nobull-allday-ripstop",
-    "title": "NOBULL Allday Ripstop"
-  },
-  {
-    "brand": "nobull",
-    "name": "nobull-drive-ripstop",
-    "url": "https://runrepeat.com/nobull-drive-ripstop",
-    "title": "NOBULL Drive Ripstop"
-  },
-  {
-    "brand": "nobull",
     "name": "nobull-outwork",
     "url": "https://runrepeat.com/nobull-outwork",
     "title": "NOBULL Outwork"
@@ -5983,6 +5983,12 @@
   },
   {
     "brand": "saucony",
+    "name": "saucony-endorphin-speed-6",
+    "url": "https://runrepeat.com/saucony-endorphin-speed-6",
+    "title": "Saucony Endorphin Speed 6"
+  },
+  {
+    "brand": "saucony",
     "name": "saucony-endorphin-trail",
     "url": "https://runrepeat.com/saucony-endorphin-trail",
     "title": "Saucony Endorphin Trail"
@@ -6127,6 +6133,12 @@
   },
   {
     "brand": "saucony",
+    "name": "saucony-ride-19",
+    "url": "https://runrepeat.com/saucony-ride-19",
+    "title": "Saucony Ride 19"
+  },
+  {
+    "brand": "saucony",
     "name": "saucony-sinister",
     "url": "https://runrepeat.com/saucony-sinister",
     "title": "Saucony Sinister"
@@ -6220,6 +6232,12 @@
     "name": "skechers-aero-burst",
     "url": "https://runrepeat.com/skechers-aero-burst",
     "title": "Skechers Aero Burst"
+  },
+  {
+    "brand": "skechers",
+    "name": "skechers-aero-elite",
+    "url": "https://runrepeat.com/skechers-aero-elite",
+    "title": "Skechers Aero Elite"
   },
   {
     "brand": "skechers",
@@ -6388,6 +6406,12 @@
     "name": "topo-atmos-2",
     "url": "https://runrepeat.com/topo-atmos-2",
     "title": "Topo Atmos 2"
+  },
+  {
+    "brand": "topo-athletic",
+    "name": "topo-aura-2",
+    "url": "https://runrepeat.com/topo-aura-2",
+    "title": "Topo Aura 2"
   },
   {
     "brand": "topo-athletic",
