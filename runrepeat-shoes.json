@@ -97,6 +97,12 @@
   },
   {
     "brand": "adidas",
+    "name": "adidas-adizero-evo-sl-2",
+    "url": "https://runrepeat.com/adidas-adizero-evo-sl-2",
+    "title": "adidas Adizero EVO SL 2"
+  },
+  {
+    "brand": "adidas",
     "name": "adidas-adizero-evo-sl-atr",
     "url": "https://runrepeat.com/adidas-adizero-evo-sl-atr",
     "title": "adidas Adizero EVO SL ATR"
@@ -1795,6 +1801,12 @@
   },
   {
     "brand": "brooks",
+    "name": "brooks-beast-gts-26",
+    "url": "https://runrepeat.com/brooks-beast-gts-26",
+    "title": "Brooks Beast GTS 26"
+  },
+  {
+    "brand": "brooks",
     "name": "brooks-caldera-7",
     "url": "https://runrepeat.com/brooks-caldera-7",
     "title": "Brooks Caldera 7"
@@ -2620,6 +2632,12 @@
     "name": "hoka-speedgoat-5-gtx",
     "url": "https://runrepeat.com/hoka-speedgoat-5-gtx",
     "title": "HOKA Speedgoat 5 GTX"
+  },
+  {
+    "brand": "hoka",
+    "name": "hoka-speedgoat-6",
+    "url": "https://runrepeat.com/hoka-speedgoat-6",
+    "title": "HOKA Speedgoat 6"
   },
   {
     "brand": "hoka",
@@ -3520,6 +3538,12 @@
     "name": "new-balance-990-v4",
     "url": "https://runrepeat.com/new-balance-990-v4",
     "title": "New Balance 990 v4"
+  },
+  {
+    "brand": "new-balance",
+    "name": "new-balance-990-v6",
+    "url": "https://runrepeat.com/new-balance-990-v6",
+    "title": "New Balance 990 v6"
   },
   {
     "brand": "new-balance",
@@ -5011,6 +5035,24 @@
   },
   {
     "brand": "nobull",
+    "name": "nobull-drive-2",
+    "url": "https://runrepeat.com/nobull-drive-2",
+    "title": "NOBULL Drive 2"
+  },
+  {
+    "brand": "nobull",
+    "name": "nobull-drive-2-ripstop",
+    "url": "https://runrepeat.com/nobull-drive-2-ripstop",
+    "title": "NOBULL Drive 2 Ripstop"
+  },
+  {
+    "brand": "nobull",
+    "name": "nobull-journey-2",
+    "url": "https://runrepeat.com/nobull-journey-2",
+    "title": "NOBULL Journey 2"
+  },
+  {
+    "brand": "nobull",
     "name": "nobull-outwork",
     "url": "https://runrepeat.com/nobull-outwork",
     "title": "NOBULL Outwork"
@@ -5020,6 +5062,12 @@
     "name": "nobull-outwork-edge",
     "url": "https://runrepeat.com/nobull-outwork-edge",
     "title": "NOBULL Outwork Edge"
+  },
+  {
+    "brand": "nobull",
+    "name": "nobull-outwork-flex",
+    "url": "https://runrepeat.com/nobull-outwork-flex",
+    "title": "NOBULL Outwork Flex"
   },
   {
     "brand": "nortiv",
