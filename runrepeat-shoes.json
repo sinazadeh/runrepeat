@@ -1633,6 +1633,12 @@
   },
   {
     "brand": "asics",
+    "name": "asics-novablast-6-gtx",
+    "url": "https://runrepeat.com/asics-novablast-6-gtx",
+    "title": "ASICS Novablast 6 GTX"
+  },
+  {
+    "brand": "asics",
     "name": "asics-s4-plus-yogiri",
     "url": "https://runrepeat.com/asics-s-4-yogiri",
     "title": "ASICS S4+ Yogiri"
@@ -1996,6 +2002,12 @@
     "name": "brooks-glycerin-max-2",
     "url": "https://runrepeat.com/brooks-glycerin-max-2",
     "title": "Brooks Glycerin Max 2"
+  },
+  {
+    "brand": "brooks",
+    "name": "brooks-glycerin-max-3",
+    "url": "https://runrepeat.com/brooks-glycerin-max-3",
+    "title": "Brooks Glycerin Max 3"
   },
   {
     "brand": "brooks",
@@ -2653,6 +2665,12 @@
   },
   {
     "brand": "hoka",
+    "name": "hoka-speedgoat-7-hike-gtx",
+    "url": "https://runrepeat.com/hoka-speedgoat-7-hike-gtx",
+    "title": "HOKA Speedgoat 7 Hike GTX"
+  },
+  {
+    "brand": "hoka",
     "name": "hoka-stinson-7",
     "url": "https://runrepeat.com/hoka-stinson-7",
     "title": "HOKA Stinson 7"
@@ -2668,6 +2686,12 @@
     "name": "hoka-tecton-x-3",
     "url": "https://runrepeat.com/hoka-tecton-x-3",
     "title": "HOKA Tecton X 3"
+  },
+  {
+    "brand": "hoka",
+    "name": "hoka-tecton-x-4",
+    "url": "https://runrepeat.com/hoka-tecton-x-4",
+    "title": "HOKA Tecton X 4"
   },
   {
     "brand": "hoka",
@@ -4579,6 +4603,12 @@
   },
   {
     "brand": "nike",
+    "name": "nike-pegasus-42-gtx",
+    "url": "https://runrepeat.com/nike-pegasus-42-gtx",
+    "title": "Nike Pegasus 42 GTX"
+  },
+  {
+    "brand": "nike",
     "name": "nike-pegasus-easyon",
     "url": "https://runrepeat.com/nike-pegasus-easyon",
     "title": "Nike Pegasus EasyOn"
@@ -6406,6 +6436,12 @@
     "name": "timberland-euro-hiker",
     "url": "https://runrepeat.com/timberland-euro-hiker",
     "title": "Timberland Euro Hiker"
+  },
+  {
+    "brand": "timberland",
+    "name": "timberland-white-ledge",
+    "url": "https://runrepeat.com/timberland-white-ledge",
+    "title": "Timberland White Ledge"
   },
   {
     "brand": "topo-athletic",
