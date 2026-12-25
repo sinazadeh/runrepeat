@@ -1633,6 +1633,12 @@
   },
   {
     "brand": "asics",
+    "name": "asics-novablast-6-gtx",
+    "url": "https://runrepeat.com/asics-novablast-6-gtx",
+    "title": "ASICS Novablast 6 GTX"
+  },
+  {
+    "brand": "asics",
     "name": "asics-s4-plus-yogiri",
     "url": "https://runrepeat.com/asics-s-4-yogiri",
     "title": "ASICS S4+ Yogiri"
@@ -1867,6 +1873,12 @@
   },
   {
     "brand": "brooks",
+    "name": "brooks-draft-xc",
+    "url": "https://runrepeat.com/brooks-draft-xc",
+    "title": "Brooks Draft XC"
+  },
+  {
+    "brand": "brooks",
     "name": "brooks-ghost-14",
     "url": "https://runrepeat.com/brooks-ghost-14",
     "title": "Brooks Ghost 14"
@@ -1996,6 +2008,12 @@
     "name": "brooks-glycerin-max-2",
     "url": "https://runrepeat.com/brooks-glycerin-max-2",
     "title": "Brooks Glycerin Max 2"
+  },
+  {
+    "brand": "brooks",
+    "name": "brooks-glycerin-max-3",
+    "url": "https://runrepeat.com/brooks-glycerin-max-3",
+    "title": "Brooks Glycerin Max 3"
   },
   {
     "brand": "brooks",
@@ -2653,6 +2671,12 @@
   },
   {
     "brand": "hoka",
+    "name": "hoka-speedgoat-7-hike-gtx",
+    "url": "https://runrepeat.com/hoka-speedgoat-7-hike-gtx",
+    "title": "HOKA Speedgoat 7 Hike GTX"
+  },
+  {
+    "brand": "hoka",
     "name": "hoka-stinson-7",
     "url": "https://runrepeat.com/hoka-stinson-7",
     "title": "HOKA Stinson 7"
@@ -2668,6 +2692,12 @@
     "name": "hoka-tecton-x-3",
     "url": "https://runrepeat.com/hoka-tecton-x-3",
     "title": "HOKA Tecton X 3"
+  },
+  {
+    "brand": "hoka",
+    "name": "hoka-tecton-x-4",
+    "url": "https://runrepeat.com/hoka-tecton-x-4",
+    "title": "HOKA Tecton X 4"
   },
   {
     "brand": "hoka",
@@ -3979,6 +4009,12 @@
   },
   {
     "brand": "nike",
+    "name": "nike-acg-pegasus-trail-gtx",
+    "url": "https://runrepeat.com/nike-acg-pegasus-trail-gtx",
+    "title": "Nike ACG Pegasus Trail GTX"
+  },
+  {
+    "brand": "nike",
     "name": "nike-acg-ultrafly-trail",
     "url": "https://runrepeat.com/nike-acg-ultrafly-trail",
     "title": "Nike ACG Ultrafly Trail"
@@ -4579,6 +4615,12 @@
   },
   {
     "brand": "nike",
+    "name": "nike-pegasus-42-gtx",
+    "url": "https://runrepeat.com/nike-pegasus-42-gtx",
+    "title": "Nike Pegasus 42 GTX"
+  },
+  {
+    "brand": "nike",
     "name": "nike-pegasus-easyon",
     "url": "https://runrepeat.com/nike-pegasus-easyon",
     "title": "Nike Pegasus EasyOn"
@@ -4942,6 +4984,12 @@
     "name": "nike-zoom-rival-multi",
     "url": "https://runrepeat.com/nike-zoom-rival-multi",
     "title": "Nike Zoom Rival Multi"
+  },
+  {
+    "brand": "nike",
+    "name": "nike-zoom-rival-xc-7",
+    "url": "https://runrepeat.com/nike-zoom-rival-xc-7",
+    "title": "Nike Zoom Rival XC 7"
   },
   {
     "brand": "nike",
@@ -5566,6 +5614,12 @@
     "name": "puma-velocity-nitro-5",
     "url": "https://runrepeat.com/puma-velocity-nitro-5",
     "title": "PUMA Velocity Nitro 5"
+  },
+  {
+    "brand": "r",
+    "name": "r-a-d-ufo",
+    "url": "https://runrepeat.com/r-a-d-ufo",
+    "title": "R.A.D UFO"
   },
   {
     "brand": "reebok",
@@ -6276,6 +6330,12 @@
     "title": "Scarpa Terra GTX"
   },
   {
+    "brand": "scarpa",
+    "name": "scarpa-zodiac-plus-gtx",
+    "url": "https://runrepeat.com/scarpa-zodiac-plus-gtx",
+    "title": "Scarpa Zodiac Plus GTX"
+  },
+  {
     "brand": "skechers",
     "name": "skechers-aero-burst",
     "url": "https://runrepeat.com/skechers-aero-burst",
@@ -6406,6 +6466,12 @@
     "name": "timberland-euro-hiker",
     "url": "https://runrepeat.com/timberland-euro-hiker",
     "title": "Timberland Euro Hiker"
+  },
+  {
+    "brand": "timberland",
+    "name": "timberland-white-ledge",
+    "url": "https://runrepeat.com/timberland-white-ledge",
+    "title": "Timberland White Ledge"
   },
   {
     "brand": "topo-athletic",
